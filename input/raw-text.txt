@@ -1,0 +1,32 @@
+Welcome to ALU Education Sample Data Extract
+
+Contact our team at support@alueducation.com or reach the student portal at students@si.alueducation.com.
+Alumni can use alumni@alumni.alueducation.com for correspondence.
+
+General inquiries: info@example.com
+HR department: hr.team@company.org
+External partner: john.doe+work@partner-firm.co.uk
+
+Suspicious entry (should be filtered): <script>alert('xss')</script>@bad.com
+Another bad entry: javascript:void@example.com
+
+Visit our website at https://www.alueducation.com for more info.
+Student resources: https://portal.si.alueducation.com/login
+News: https://news.example.org/2024/article?id=42&ref=home
+
+Phone numbers:
+- Main office: +1 (202) 555-0173
+- Support line: 800-555-0199
+- International: +44 20 7946 0958
+- Local: 703.555.0142
+
+Payment records (masked in output):
+- Card ending 1234: 4111 1111 1111 1234
+- Card on file: 5500-0000-0000-0004
+- Old card: 3782-822463-10005
+
+Duplicate email test:
+support@alueducation.com
+info@example.com
+hr.team@company.org
+
